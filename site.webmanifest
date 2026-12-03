@@ -1,0 +1,9 @@
+{
+  "name": "Pavimentos Párraga",
+  "short_name": "Paviparraga",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f7f2ea",
+  "theme_color": "#1c1612",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
